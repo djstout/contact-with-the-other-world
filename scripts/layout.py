@@ -14,7 +14,7 @@ size only to break ties. So, page by page:
               that ends a sentence well short of the right edge
   marks       the printer's gathering marks at the foot of a page (B, C2…) are dropped
 
-Some passages the readings could not follow (the numbered verses of the Gita, the list of essays in Appendix XII) are
+Some passages the readings could not follow (the list of phenomena on pp. 20–21, the tables on p. 179) are
 set by hand from the scan in proofreading/hand.md and stand in for those lines.
 
 Lines are joined into paragraphs; a word broken at a line end is joined, keeping the hyphen only if the book never
@@ -86,9 +86,9 @@ OPENINGS = {
     88: ("is a process now very widely", "Telepathy "),
     98: ("have discussed the meaning", "We "),
     128: ("popular terms for the method", "The "),
-    149: ("has frequently been", "It "),
+    149: ("ing to represent the supernatural", "It has frequently been the accusation that experiences purport"),
     164: ("only spontaneous incidents", "The "),
-    189: ("is always the most important resource", "Experiment "),
+    189: ("science when it wants", "Experiment is always the most important resource of "),
     227: ("present chapter will", "The "),
     263: ("died on August", "Professor James "),
     281: ("after I had published", "Soon "),
@@ -110,10 +110,11 @@ OPENINGS = {
 }
 
 
-HAND_LINES = {13: [(0, None)], 19: [(0, None)], 203: [(0, None)], 358: [(0, None)], 520: [(0, None)]}
+HAND_LINES = {13: [(0, None)], 19: [(0, None)], 36: [(21, None)], 37: [(0, 7)], 203: [(0, None)], 358: [(0, None)], 520: [(0, None)]}
 NOTES_AT = {
     46: r'1\s*[“”]?\s*Proceedings',
     107: r'1\s*[“”]?\s*Proceedings',
+    122: r'1\s*[“”]?\s*Proceedings',
     174: r'1\s*[“”]?\s*Proceedings',
     175: r'1\s*[“”]?\s*Proceedings',
     287: r'1\s*Reference to his',
@@ -125,7 +126,23 @@ VERSE_SET_IN = []
 VERSE_AT = {}
 BESIDE_FIGURE = {}
 CARRY_ON = []
-NEW_PARAGRAPH = []
+NEW_PARAGRAPH = [
+    (102, "“In reply to inquiries"), (105, "“Dear Sir"), (169, "“Dear Doctor"), (169, "“I am on the track"),
+    (170, "“My Dear Sir"), (170, "“I am sorry to inform"), (171, "I have not been entirely"), (172, "“I wish to give"),
+    (172, "“Dear Sir"), (172, "“My mother used to say"), (181, "“I was in very weak"), (181, "“I was so distressed"),
+    (183, "“When I was living"), (355, "(Was there anything else"),
+]
+# date lines, closes and signatures, set to the right as the book sets them: (PDF page, how the line begins)
+SIGNATURES = [
+    (101, "“‘BRANTWOOD"), (102, "“‘JOAN R"), (102, "“‘January 26"), (103, "“‘November, 1884"), (103, "“‘JEANIE"),
+    (104, "“S. G. G"), (104, "“January 15"), (105, "“JAMES H"), (105, "“FREDERIKA"), (105, "“BROOKLYN"),
+    (105, "“May 6"), (106, "“(Mrs.) F"), (110, "“TICKHILL"), (111, "“September, 1893"), (169, "February 4, 1907"),
+    (169, "“Yours truly"), (169, "“Dr. H. L."), (170, "“March 15"), (170, "“Yours truly"), (170, "“DR. H. L."),
+    (170, "“Your cousin"), (170, "“ELSIE"), (171, "“BUFFALO"), (171, "“Cordially"), (171, "“FRANK W"),
+    (172, "“March 3"), (172, "“Yours faithfully"), (172, "“HARRISON"), (172, "“MILWAUKEE"), (176, "“November 9"),
+    (179, "“R"), (180, "“ULYSSES"), (180, "“April, 1892"), (183, "“LAHAINA"), (183, "“Sincerely"), (183, "“A. B. W"),
+    (187, "“MARY SEYMOUR"),
+]
 PROSE_LINES = []
 GATHERING_MARK = re.compile(r"[A-ZА-Я]{1,2}\s?2?")
 MARK = r"(?:[*°®•†‡§¶‘]|\d{1,2})"     # ‘: a superior 1 the readings took for a quotation mark
@@ -343,10 +360,12 @@ JOIN = {
     "aufge-fangen", "consi-déré", "dist-inta", "divina-toriæ", "gere-bat", "in-adaequaten", "intel-lectus",
     "mani-festar", "om-nino", "opé-rant", "pau-perem", "psi-chiatria", "scien-tifiche", "sugges-tione",
     "théra-peutiques", "uti-liser",
+    # names and words broken at a line end, checked on the scan
+    "bel-fast", "liver-pool", "choic-est", "com-batting", "exor-cize", "pre-ferring", "coöp-erators",
     # English the book prints whole elsewhere
     "pre-tence", "super-normal",
 }
-KEEP = set()
+KEEP = {"in-law"}
 KEPT = []
 HYPHENS = ROOT / "proofreading" / "hyphens.md"
 
@@ -367,6 +386,8 @@ def join_lines(a, b, words):
                 return a[:-1] + b
             KEPT.append(f"{m1.group(1)}-{m2.group(1)}")
         return a + b
+    if a.endswith("——"):                                 # a name left blank: "Miss W—— / knew"
+        return a + " " + b
     if a.endswith(("—", "‘", "“")) or b.startswith("—") and not b.startswith("——"):
         return a + b                                     # a dash at either end of a line: "it seems to me / —to"
     return a + " " + b
@@ -437,6 +458,8 @@ def main():
                         n = j
                         lines[j] = prefix + line[match.start():]
                         break
+                else:
+                    sys.exit(f"OPENINGS: page {p}: {phrase!r} was not found")
             taken.update(range(first, first + n))
             at[first] = blocks
         for a, b in HAND_LINES.get(p, []):
@@ -486,6 +509,11 @@ def main():
                 else:
                     flush()
                     cur = ["note", "[+] " + l]
+                continue
+            if any(p == q and l.startswith(w) for q, w in SIGNATURES):
+                flush()
+                out.append("{signature} " + l.strip())
+                first_on_page, ended = False, False
                 continue
             if kind == "verse":
                 flush()

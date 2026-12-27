@@ -55,3 +55,24 @@ Were we mere animals without ideals or hopes, we might be indifferent to the cou
 It has been clear in my treatment of the data that my own tendency is towards a spiritistic explanation. Indeed my attitude on the subject is so well known that I have not tried to conceal my bias when discussing explanations, nor to practice any obsequiousness when weighing evidence. I have been expounding a theory which has long appeared to me to be proved, and I have been trying to present the facts in a way to increase the difficulties of skepticism in rejecting that conclusion. It has been apparent throughout that I accept the spiritistic explanation of the facts, though I have endeavored to do justice to opposing views. But I have tried also to show that there are facts which the opposing theories cannot explain, and from these facts the argument gains its force.
 
 But while I have presented the spiritistic hypothesis as the only one that even approximates an explanation, readers must not misunderstand the conditions under which I maintain such a doctrine. The prejudices and the ignorance of a century are organized against even the use of the term; and all the illusions which that century of progress in physical science has produced, together with the barriers of all sorts of orthodoxy, scientific, literary, and esthetic, are resorted to in defence of a hostile attitude toward the doctrine, though religions and philosophies pretend to believe the same thing under another name. Whoever accepts the belief in spirits from scientific evidence has to face this situation; and, if he has any regard for the good will of his neighbors, he will let the subject entirely alone. But cowardice is no safe refuge from facts, and there are people who know that truth and virtue are not under the dominion of fashion and good taste. They insist on ignoring mere orthodoxies as such and on penetrating the disguises of ignorance and custom to explore the despised territories of hard facts. They
+
+<!-- Page 36:21 -->
+{label} “Physical
+| Lights, both fixed and moved.
+| Halo, encircling the medium.
+| Spectra, luminous, or otherwise visible.
+| Self-visible spirits.
+| Sounds, cries, voices in the air, trumpets, speaking spectres (materializations), musical intonations, musical instruments played.
+{label} “Physiological
+| Trance.
+| Magnetic sleep.
+| Magnetic insensibility.
+{label} “Psychological or Physico-psychological.
+| Spirit speaking, spirit writing.
+
+<!-- Page 37:0 -->
+| Speaking unknown languages (‘speaking with tongues,’ echolalia).
+| Answering mental questions.
+| Clairvoyance, in relation to both time and space.
+| Magnetization, by the eye, the hand, music, or water.
+| Spirits answering questions through mediums or without mediums.”

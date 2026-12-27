@@ -2,30 +2,21 @@
 
 By scripts/layout.py: check each on the scan; a word to join goes in JOIN.
 
-- Bel-fast
-- Liver-pool
-- W-knew
-- any-think
 - bean-pole
 - bell-shaped
-- choic-est
-- com-batting
-- coöp-erators
 - cross-correspondence
 - cross-correspondences
 - cross-questioning
 - cross-reference
 - cross-references
 - death-bed
-- des-scribing
-- exor-cize
 - half-bell
 - half-muttered
 - high-spirited
+- in-law
 - life-principle
 - non-evidential
 - open-mindedness
-- pre-ferring
 - rose-colored
 - sand-waste
 - self-consciousness

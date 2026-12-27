@@ -30,6 +30,7 @@ PUNCT_SYMBOL = r"[!?]"     # a figure read as ! or ?: only after a stop or a clo
 MARKS = {
     46: [(r"mentioned above[^A-Za-z\n]* took", "mentioned above,⟨⟩ took")],
     107: [(r'English “Proceedings[.,”’" 1¹]* I can choose', 'English “Proceedings.”⟨⟩ I can choose')],
+    122: [(r"Ramsden,1 published", "Ramsden,⟨⟩ published")],
     174: [(r"by two persons[. ’'1¹]*", "by two persons.⟨⟩")],
     175: [(r'Dead[”’" !1¹]* an incident', 'Dead”⟨⟩ an incident')],
     287: [(r"sitter\.[^A-Za-z\n]* Immediately came", "sitter.⟨⟩ Immediately came")],
@@ -38,6 +39,7 @@ MARKS = {
 NOTE_TEXT = {
     46: '“Proceedings” English S. P. R., Vol. I., p. 106.',
     107: '“Proceedings,” English S. P. R., Vol. I, p. 263.',
+    122: '“Proceedings,” English S. P. R., Vol. XXI, pp. 60–93.',
     174: '“Proceedings,” English S. P. R., Vol. I, p. 106.',
     175: '“Proceedings,” English S. P. R., Vol. III, p. 87.',
     287: 'Reference to his “A Connecticut Yankee at the Court of King Arthur” is also probably intended, and was “lost on” J. H. H., being noted by Miss Tubby, his secretary, when reading proof of this record.',
