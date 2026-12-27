@@ -5,7 +5,7 @@ James H. Hyslop’s *Contact with the Other World: The Latest Evidence as to Com
 ## Downloads
 
 - [EPUB](https://github.com/djstout/contact-with-the-other-world/releases/latest/download/Contact.with.the.Other.World.epub): for a phone, tablet or e-reader. The contents, notes and index are links.
-- [PDF](https://github.com/djstout/contact-with-the-other-world/releases/latest/download/Contact.with.the.Other.World.pdf): for a computer or for printing, 547 pages at 6 × 9 inches, with working links.
+- [PDF](https://github.com/djstout/contact-with-the-other-world/releases/latest/download/Contact.with.the.Other.World.pdf): for a computer or for printing, 546 pages at 6 × 9 inches, with working links.
 - [Kindle MOBI](https://github.com/djstout/contact-with-the-other-world/releases/latest/download/Contact.with.the.Other.World.mobi): a Kindle's web browser can download this file directly.
 
 ## In the edition

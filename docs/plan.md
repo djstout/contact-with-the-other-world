@@ -27,7 +27,7 @@ The plate groups were inspected in full. The unnumbered section titles have been
 
 ## Build checks
 
-All three local Vision batches and both Tesseract witness batches finished. The final reconcile processed 492 scan leaves. All 213 remaining disputed passages were checked against the scan crops. The final vote and note checks report no open cases. The EPUB carries 501 ordered page markers, seven notes with return links, 846 index links and 14 plates. EPUBCheck and the series link, image and CSS checks passed. The print build has 547 pages at 432 × 648 points.
+All three local Vision batches and both Tesseract witness batches finished. The final reconcile processed 492 scan leaves. All 213 remaining disputed passages were checked against the scan crops. The final vote and note checks report no open cases. The EPUB carries 501 ordered page markers, seven notes with return links, 846 index links and 14 plates. EPUBCheck and the series link, image and CSS checks passed. The print build has 546 pages at 432 × 648 points.
 
 ## Second pass, before release
 
