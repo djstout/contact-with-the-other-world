@@ -5,7 +5,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | PDF | phrase | found | mark |
 |---|---|---|---|
 | 25 | the stream of consciousness or personality |  |  |
-| 25 | the stream of consciousness or personalty |  |  |
+| 25 | the stream of consciousness or personality |  |  |
 | 25 | personal identity |  |  |
 | 26 | how |  |  |
 | 27 | fact |  |  |
@@ -24,10 +24,10 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 37 | grammata |  |  |
 | 40 | Seer |  |  |
 | 40 | Traüme eines Geistessehers |  |  |
-| 44 | A |  |  |
+| 44 | A |  | drop |
 | 46 | origin |  |  |
 | 46 | validity |  |  |
-| 48 | W |  |  |
+| 48 | W |  | drop |
 | 49 | Thought Reading |  |  |
 | 50 | Journal |  |  |
 | 53 | spontaneous |  |  |
@@ -62,7 +62,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 87 | nature of |  |  |
 | 89 | living |  |  |
 | 90 | implies no explanation whatever of the facts so named |  |  |
-| 90 | A’s |  |  |
+| 90 | A’s |  | drop |
 | 94 | direct |  |  |
 | 95 | fourth |  |  |
 | 97 | explain |  |  |
@@ -81,16 +81,16 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 108 | a penholder with thimble inverted on the end |  |  |
 | 108 | a small gold ear-ring |  |  |
 | 108 | Object |  |  |
-| 108 | A |  |  |
+| 108 | A |  | drop |
 | 108 | Result |  |  |
 | 108 | Object |  |  |
-| 108 | A |  |  |
+| 108 | A |  | drop |
 | 108 | Result |  |  |
 | 108 | Object |  |  |
-| 108 | A |  |  |
+| 108 | A |  | drop |
 | 108 | Result |  |  |
 | 109 | Object |  |  |
-| 109 | A |  |  |
+| 109 | A |  | drop |
 | 109 | Result |  |  |
 | 112 | in articulo mortis |  |  |
 | 122 | by the raps that she heard |  |  |
@@ -111,15 +111,15 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 170 | The child had not been informed of her death |  |  |
 | 171 | viva voce |  |  |
 | 172 | they are killing me |  |  |
-| 176 | A |  |  |
+| 176 | A |  | drop |
 | 177 | dead |  |  |
-| 177 | W |  |  |
+| 177 | W |  | drop |
 | 177 | was six foot two or three inches in height |  |  |
 | 184 | round |  |  |
 | 184 | body |  |  |
 | 184 | in |  |  |
 | 184 | rotate |  |  |
-| 185 | Q |  |  |
+| 185 | Q |  | drop |
 | 185 | used to sit late at night writing articles |  |  |
 | 191 | volatile ferrum |  |  |
 | 191 | pro telo impinget |  |  |
@@ -139,20 +139,22 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 198 | kai |  |  |
 | 200 | kai autos ouranos akumon |  |  |
 | 201 | My answer to autos ouranos akumen |  |  |
+| 201 | akumon |  | keep |
 | 205 | Good |  |  |
 | 206 | He certainly did |  |  |
 | 206 | modus operandi |  |  |
 | 206 | Oh yes |  |  |
 | 207 | books |  |  |
-| 209 | W |  |  |
-| 210 | of |  |  |
-| 210 | W |  |  |
-| 212 | W |  |  |
-| 212 | J |  |  |
-| 213 | W |  |  |
-| 213 | J |  |  |
+| 209 | W |  | drop |
+| 210 | of |  | drop |
+| 210 | W |  | drop |
+| 210 | W |  | drop |
+| 212 | W |  | drop |
+| 212 | J |  | drop |
+| 213 | W |  | drop |
+| 213 | J |  | drop |
 | 216 | pencil in hand |  |  |
-| 217 | A |  |  |
+| 217 | A |  | drop |
 | 223 | raps |  |  |
 | 223 | mental |  |  |
 | 223 | raps |  |  |
@@ -162,10 +164,10 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 224 | post mortem |  |  |
 | 248 | alter ego |  |  |
 | 262 | modus operandi |  |  |
-| 264 | wavy |  |  |
-| 269 | A |  |  |
+| 264 | wavy |  | drop |
+| 269 | A |  | drop |
 | 272 | and |  |  |
-| 277 | A |  |  |
+| 277 | A |  | drop |
 | 278 | pink pajamas |  |  |
 | 278 | when |  |  |
 | 278 | was not present at all |  |  |
@@ -173,7 +175,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 278 | black necktie |  |  |
 | 281 | jeu d’esprit |  |  |
 | 286 | nom de plume |  |  |
-| 296 | A |  |  |
+| 296 | A |  | drop |
 | 297 | Titanic |  |  |
 | 299 | Sesame |  |  |
 | 301 | cabbage |  |  |
@@ -187,17 +189,17 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 312 | vraisemblance |  |  |
 | 312 | interpreted |  |  |
 | 312 | a priori |  |  |
-| 329 | W |  |  |
-| 330 | black |  |  |
+| 329 | W |  | drop |
+| 330 | black |  | drop |
 | 337 | she thought she was a man |  |  |
-| 352 | Y |  |  |
-| 352 | Y |  |  |
-| 352 | W |  |  |
-| 354 | W |  |  |
+| 352 | Y |  | drop |
+| 352 | Y |  | drop |
+| 352 | W |  | drop |
+| 354 | W |  | drop |
 | 354 | was |  |  |
-| 355 | Yes |  |  |
-| 355 | Were |  |  |
-| 356 | A |  |  |
+| 355 | Yes |  | drop |
+| 355 | Were |  | drop |
+| 356 | A |  | drop |
 | 359 | what |  |  |
 | 359 | that |  |  |
 | 359 | something |  |  |
@@ -209,7 +211,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 377 | a priori |  |  |
 | 380 | two |  |  |
 | 383 | disprove |  |  |
-| 385 | A |  |  |
+| 385 | A |  | drop |
 | 386 | real |  |  |
 | 388 | intermundia |  |  |
 | 392 | mental |  |  |
@@ -221,7 +223,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 398 | fact |  |  |
 | 399 | believed |  |  |
 | 399 | Competency |  |  |
-| 401 | Away off |  |  |
+| 401 | Away off |  | drop |
 | 403 | seeing |  |  |
 | 411 | memory |  |  |
 | 412 | transmissive |  |  |
@@ -249,7 +251,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 445 | dissociated |  |  |
 | 445 | one |  |  |
 | 445 | many |  |  |
-| 445 | We |  |  |
+| 445 | We |  | drop |
 | 447 | rapport |  |  |
 | 447 | faculties |  |  |
 | 448 | form |  |  |
@@ -274,14 +276,14 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 469 | materia medica |  |  |
 | 469 | spiritus medicus |  |  |
 | 470 | materia medica |  |  |
-| 479 | A |  |  |
+| 479 | A |  | drop |
 | 479 | salvation |  |  |
 | 482 | is |  |  |
 | 491 | primum mobile |  |  |
 | 503 | primum mobile |  |  |
-| 506 | A |  |  |
+| 506 | A |  | drop |
 | 511 | cui bono |  |  |
 | 511 | facts |  |  |
 | 514 | a priori |  |  |
-| 516 | A |  |  |
+| 516 | A |  | drop |
 | 519 | via media |  |  |

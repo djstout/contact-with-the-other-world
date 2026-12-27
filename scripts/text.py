@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from marks import MARKS  # noqa: E402
 from proofreading import PROOFREADING  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -24,7 +25,7 @@ def numbers(t):
     t = THOUSANDS.sub(lambda m: m.group(1) + m.group(2).replace(", ", ","), t)
     t = DECIMAL.sub(r"\1.\2", t)
     t = re.sub(r"\b(\d{1,3})\. (\d\d)\b(?=[,;])", r"\1.\2", t)        # a time or a decimal: 10. 30, 108. 42
-    return re.sub(r"(?<=\d) ?: ?(?=\d)", " : ", t)          # a ratio, set 1 : 6 as the book sets it
+    return re.sub(r"(?<=\d) ?: ?(?=\d)", ":", t)          # a time or a verse, closed up as the book sets it: 3:40, 1:15
 
 
 CONTRACTION = re.compile(r"(?<=[A-Za-z.])’ (?=(?:s|t|ll|re|ve|d|m|clock)\b)")
@@ -93,6 +94,12 @@ def load():
                 pages[leaf] = re.sub(old, new, pages[leaf], flags=re.MULTILINE | re.DOTALL)
     if 36 in pages:
         pages[36] = pages[36].replace("Phystological", "Physiological")
+    for p, old, new in MARKS:
+        lines = pages.get(p, "").split("\n")
+        if lines.count(old) != 1:
+            sys.exit(f"marks.py: page {p}: {old!r} is {lines.count(old)} lines")
+        lines[lines.index(old)] = new
+        pages[p] = "\n".join(lines)
     for p, old, new in PROOFREADING:
         n = pages.get(p, "").count(old)
         if n != 1:

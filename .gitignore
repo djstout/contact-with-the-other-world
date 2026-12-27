@@ -4,7 +4,7 @@ __pycache__/
 build/*.tmp.epub
 build/ocr-pack*/
 # Full-resolution page images of the scan (over GitHub's file limit), from the Internet Archive item
-# b30010135 (its _jp2.zip). Used for Vision readings, crops and the slant of each word.
+# contactwithother00hysl_0 (its _jp2.zip). Used for Vision readings, crops and the slant of each word.
 original/*page images.zip
 original/pages/
 

@@ -2,15 +2,16 @@
 
 James H. Hyslop’s *Contact with the Other World: The Latest Evidence as to Communication with the Dead*. The Century Co., New York, June 1919. Anamnesis Edition 1.0, prepared by Daniel Stout II.
 
-## Files
+## Downloads
 
-- [EPUB](build/Contact%20with%20the%20Other%20World.epub)
-- 6 × 9 inch print PDF, 545 pages, in `build/`.
+- [EPUB](https://github.com/djstout/contact-with-the-other-world/releases/latest/download/Contact.with.the.Other.World.epub): for a phone, tablet or e-reader. The contents, notes and index are links.
+- [PDF](https://github.com/djstout/contact-with-the-other-world/releases/latest/download/Contact.with.the.Other.World.pdf): for a computer or for printing, 547 pages at 6 × 9 inches, with working links.
+- [Kindle MOBI](https://github.com/djstout/contact-with-the-other-world/releases/latest/download/Contact.with.the.Other.World.mobi): a Kindle's web browser can download this file directly.
 
 ## In the edition
 
 - Four parts and 31 chapters, with the printed contents linked to the text.
-- All 501 source page markers, six linked footnotes, and 846 linked index references.
+- All 501 source page markers, seven linked footnotes, and 846 linked index references.
 - Four rebuilt tables on printed page 179, and 14 plates in the two original illustration groups.
 - Reconciled Internet Archive, Apple Vision and Tesseract readings. The [edition plan](docs/plan.md) explains how the two missing witness leaves were handled.
 
